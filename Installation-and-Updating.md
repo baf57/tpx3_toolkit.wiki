@@ -9,7 +9,7 @@ Generally, the installation will follow these steps:
 These steps may differ depending on your OS. I will outline some of the steps here for Linux, though on Windows and MacOS the steps will be similar.
 
 ## Installation (Linux)
-### 0. Installing Dependencies
+### Step 0. Installing Dependencies
 #### Rust
 Before beginning, it is important to install the Rust compiler. A detailed description on installing the Rust compiler can be found [here](https://www.rust-lang.org/tools/install), however the simplest way is by using `rustup`, which can be accomplished by executing
 ```sh
